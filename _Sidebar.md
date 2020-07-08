@@ -1,0 +1,1 @@
+$https://github.com/Juvla/discord-nuke-bot.wiki.git
